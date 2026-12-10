@@ -1,0 +1,34 @@
+{
+  "p2_protocol_version": "pivot_p2_confirmatory_v1.0",
+  "based_on_p1_protocol": "pivot_p1_frozen_v1.0",
+  "frozen_config_version": "ast_cov_p1_v1.0",
+  "frozen_config_sha256": "3088f4aa8571327d67dca3602fc031e688014f12becdf588766f21b14453c018",
+  "python_version": "3.12.10",
+  "numpy_version": "2.5.4",
+  "pandas_version": "3.1.1",
+  "confirmatory_async_aggregate_regimes": [
+    "S03_Async_60_60_Off25ms",
+    "S04_Async_30_60_Off45ms",
+    "S05_Async_30_60_Drift40ms_Curved",
+    "S06_Async_30_60_Off80ms",
+    "S07_VFR_Jitter5ms_Async",
+    "S12_CorrelatedNoise_NonIID_Async"
+  ],
+  "unseen_chirp_regimes": [
+    "S16_UnseenChirp_Async_30_60_Off45ms",
+    "S17_UnseenChirp_Drift350ppm_VFR",
+    "S18_UnseenChirp_HeavyTailStudentT_Async",
+    "S19_UnseenChirp_Compound_Calib_Missing"
+  ],
+  "thresholds_locked_from_p1": {
+    "primary_h1_min_rel_aurc_reduction_vs_b7_async_pct": 10.0,
+    "clean_non_inferiority_margin_mm": 0.5,
+    "min_conditional_retained_coverage_async": 0.9,
+    "anisotropy_min_delta_aurc_vs_trace_matched_mm": 0.5,
+    "nominal_95pct_cov_band": [
+      0.85,
+      0.98
+    ]
+  },
+  "stochastic_control_seed": 31415
+}

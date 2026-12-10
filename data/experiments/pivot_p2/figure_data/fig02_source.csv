@@ -1,0 +1,3 @@
+case,eig_min_px,eig_max_px
+Stationary Joint ($\|g\|=0$),2.0518284528683193,2.0518284528683193
+"Fast Motion Tangent ($g=[450, 220]$ px/s)",2.0518284528683197,7.788613483797999
